@@ -67,3 +67,6 @@ This project is an interactive HR Analytics Dashboard built using **Microsoft Po
 The objective of this dashboard is to provide HR teams with actionable insights into employee attrition patterns, enabling informed decisions regarding workforce planning, employee engagement, and retention strategies.
 
 ---
+
+Dashboard preview / screenshot :
+https://github.com/sujalnegi3/IBM-HR-ANALYTICS-DASHBOARD/blob/main/Screenshot%202026-05-30%20131541.png
